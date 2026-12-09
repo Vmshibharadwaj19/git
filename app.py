@@ -1,11 +1,20 @@
 
 print("jio jeebharke")
 
+<<<<<<< HEAD
 print("vamshi")
 
 print("hello")
+=======
+print("Linux")
+print("vamshi")
+
+>>>>>>> 76194d591fabf2c213326ab874ba4145bd534272
 print("hi")
 
 
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 76194d591fabf2c213326ab874ba4145bd534272

@@ -14,7 +14,7 @@ print("hi")
 
 print("sdfghjkl")
 print("donald trump")
-
+print(modi)
 print("putin")
 
 print ("hello world")

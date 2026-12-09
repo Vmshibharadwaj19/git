@@ -19,6 +19,7 @@ print("putin")
 
 print ("hello world")
 print("meloni")
+git("usa")
 <<<<<<< HEAD
 print("canda")
 =======

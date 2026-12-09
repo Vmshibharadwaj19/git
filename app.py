@@ -20,6 +20,6 @@ print("putin")
 print ("hello world")
 print("meloni")
 <<<<<<< HEAD
-
+print("canda")
 =======
 >>>>>>> 76194d591fabf2c213326ab874ba4145bd534272

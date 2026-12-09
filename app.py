@@ -14,6 +14,10 @@ print("hi")
 
 print("sdfghjkl")
 
+print("putin")
+
+print ("hello world")
+
 <<<<<<< HEAD
 
 =======
